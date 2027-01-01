@@ -1,0 +1,25 @@
+Neural Piano | 1.0.0
+
+For material in this revision, to the extent the project holds the rights:
+
+* Original Neural Piano software is licensed under Apache-2.0. This
+  includes the engine, training and build scripts, web and native client
+  code, Neural Piano integration tools, MCP tools, game code and examples.
+  Third-party components retain their own licenses. The RUI SDK is not
+  included as a development kit.
+  See LICENSES/Apache-2.0.txt. You can distribute modified binaries
+  without releasing source. Comply with section 4 on redistribution.
+* CC-BY-SA-4.0 covers original contributions to model weights, instrument
+  banks, profiles, tables and documentation. See LICENSES/CC-BY-SA-4.0.txt.
+  Credit Neural Piano G1 and any named authors, retain source and license
+  information and indicate changes. ShareAlike concerns shared adaptations
+  of covered material. It does not require disclosure of optimization code.
+  https://creativecommons.org/licenses/by-sa/4.0/
+* Embedded data retains its own terms even in a binary or script. Keep
+  supplier notices and credits. Third-party material retains its licenses.
+  CC0 source material remains CC0.
+* CC-BY-4.0 covers original musical contributions, recordings and original
+  Lisière artwork to the extent rights are held. See LICENSES/CC-BY-4.0.txt
+  and RIGHTS.md. Third-party terms still apply. The name, logo and brand
+  identity are excluded. No endorsement or trademark rights are granted.
+  The project claims no royalties on music you create.

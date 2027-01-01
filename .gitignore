@@ -1,0 +1,8 @@
+/target/
+/note.wav
+/note.events
+/reference.wav
+/k.wav
+/bt.wav
+__pycache__/
+*.pyc

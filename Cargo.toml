@@ -1,0 +1,46 @@
+[package]
+name = "neural-piano"
+version = "1.0.0"
+edition = "2024"
+publish = false
+license = "Apache-2.0" # code only, see LICENSE for embedded data
+autobins = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+name = "piano"
+path = "src/lib.rs"
+
+[[bin]]
+name = "render"
+path = "src/render.rs"
+
+[[bin]]
+name = "play"
+path = "src/host/main.rs"
+required-features = ["live"]
+
+[features]
+studio = []
+default = ["packed","modal","scratch","salvo","interleave","unroll"]
+packed = []
+modal = []
+scratch = []
+salvo = []
+interleave = []
+unroll = []
+k = []
+bt = []
+live = ["dep:windows"]
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "=0.62.2", optional = true, features=["Win32_Media_Audio","Win32_System_Com","Win32_System_Com_StructuredStorage","Win32_System_Variant","Win32_System_Threading","Win32_Security"] }
+
+[profile.release]
+codegen-units = 1
+lto = "fat"
+panic = "abort"
+strip = true
+
+
+

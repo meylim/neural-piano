@@ -1,0 +1,25 @@
+name: Check source edition
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -B tools/verify.py
+          python3 -B tools/test_midi.py
+          python3 -B training/package.py
+          python3 -B tools/table.py
+          cargo test --release --locked
+          python3 tools/phrase.py
+          cargo run --release --locked --bin render -- note.events note.wav
+          test -s note.wav
+      - name: check_archive
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          git archive --prefix=piano-g1/ --format=zip -o "$RUNNER_TEMP/piano-g1.zip" HEAD
+          sha256sum "$RUNNER_TEMP/piano-g1.zip"
