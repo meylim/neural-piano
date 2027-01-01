@@ -20,6 +20,8 @@
 
 Studio opens on the **Yamaha C5**. Play the same phrase on the C3, the Meta upright and the Disklavier. Adjust the touch or room. The Web and Windows editions can record and export MIDI or WAV. Audio is rendered on your device.
 
+**How does a note take shape?** Select **ⓘ** in the top bar to see which instrument and engine you’re using. Follow a keystroke from the neural hammer to the vibrating strings. In the Windows and Linux apps, **F1** opens the same panel.
+
 [Web · Windows · Linux](KITS.md)　·　[Watch the film](media/film.mp4)　·　[Instrument sources](media/instruments.md)
 
 ### Listen　/　Practice
@@ -64,7 +66,7 @@ With an audio-capable client, an agent can write tracks, listen to a render and 
 
 ![Key, hammer, strings and stereo output](media/action-en.svg)
 
-The hammer model takes **5,445 bytes**. Its controls are prepared for 88 keys and 127 velocities, giving 11,176 combinations. At note onset the engine reads the table, excites string modes and tracks pedal changes. The acoustic bank is separate.
+The hammer’s two learned components fit in a **5,445-byte** file. A separate table covers 88 keys at 127 velocities, or 11,176 combinations. At each strike, the network also takes the pedals and the previous strike into account. The physical model carries the vibrations forward as you play. Each piano has its own acoustic bank.
 
 The source package includes the Rust engine, the neural hammer and the Meta piano bank. Windows and Linux applications are distributed as binaries. Their user interface source code and the RUI SDK are not included.
 

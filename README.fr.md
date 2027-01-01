@@ -20,6 +20,8 @@
 
 Le Studio s’ouvre sur le **Yamaha C5**. Rejouez la même phrase sur le C3, le droit Meta et le Disklavier. Changez de toucher ou de salle. Sur le Web et sous Windows, vous pouvez enregistrer votre jeu et l’exporter en MIDI ou en WAV. Le son est calculé sur votre appareil.
 
+**Comment naît une note ?** Sélectionnez **ⓘ** dans la barre du haut pour identifier l’instrument et le moteur actifs. Suivez le trajet d’une frappe, du marteau neuronal aux cordes qui vibrent. Dans les applications Windows et Linux, **F1** ouvre la même fiche.
+
 [Web · Windows · Linux](KITS.md)　·　[Voir le film](media/film.mp4)　·　[Origine des banques](media/instruments.md)
 
 ### Écouter　/　Pratiquer
@@ -64,7 +66,7 @@ Avec un client qui accepte l’audio, un agent peut écrire des pistes, écouter
 
 ![Touche, marteau, cordes et sortie stéréo](media/action-fr.svg)
 
-Le marteau tient dans **5 445 octets**. Avant le jeu, ses commandes sont préparées pour 88 touches et 127 vélocités, soit 11 176 combinaisons. À la frappe, le moteur lit la table, excite les modes des cordes et suit les événements de pédale. La banque acoustique du piano occupe un espace distinct.
+Les deux réseaux du marteau tiennent dans un fichier de **5 445 octets**. Une table distincte couvre 88 touches et 127 vélocités, soit 11 176 combinaisons. À chaque frappe, le réseau tient aussi compte des pédales et de la frappe précédente. Le modèle physique prolonge les vibrations au fil du jeu. Chaque piano possède sa propre banque acoustique.
 
 Les sources comprennent le moteur Rust, le marteau neuronal et la banque Meta. Les applications Windows et Linux sont proposées sous forme compilée. Le code de leur interface et le SDK RUI ne sont pas fournis.
 
